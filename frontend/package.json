@@ -1,0 +1,21 @@
+{
+  "name": "asi-svpcet-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "dev:api": "node --watch --env-file=.env server/index.js",
+    "start": "node --env-file=.env server/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "express": "^5.1.0",
+    "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}
